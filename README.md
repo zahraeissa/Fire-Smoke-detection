@@ -1,5 +1,5 @@
-﻿# Fire-Smoke-detection
-# Fire & Smoke Watch
+
+# Fire & Smoke Detection
 
 An AI-powered fire and smoke detection system with a web interface built in Streamlit. Upload an image or a video, and the model outlines any fire or smoke it finds with a labeled box and a confidence score, so you can spot danger early and judge how reliable each alert is.
 
